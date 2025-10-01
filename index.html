@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>カレンダー
+    </title>
+    <link rel="stylesheet" href="13.css">
+</head>
+
+<body>
+
+    <h1>かれんだー</h1>
+
+    <div id="monthControl">
+        <button id="prevMonth">&lt; 前月</button>
+        <span id="monthLabel"></span>
+        <button id="nextMonth">翌月 &gt;</button>
+    </div>
+
+    <table id="calendar">
+        <thead>
+            <tr>
+                <th>日</th>
+                <th>月</th>
+                <th>火</th>
+                <th>水</th>
+                <th>木</th>
+                <th>金</th>
+                <th>土</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span id="close">&times;</span>
+            <h2 id="eventTitle"></h2>
+            <p id="eventDate"></p>
+            <img id="eventImage" src="" alt="" style="max-width:100%; border-radius:10px; display:none;">
+        </div>
+    </div>
+
+    <script src="13.js"></script>
+</body>
+
+</html>
